@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Aiquis UIカタログの移行先と、Astryxの公式ドキュメント・ソースコードをご案内します。">
+    <title>Aiquis UI カタログの移行先</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --paper: #fafaf8;
+        --ink: #202523;
+        --muted: #505a55;
+        --accent: #175c48;
+        --button-text: #fff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #171b19;
+          --ink: #eff3ee;
+          --muted: #b8c3bd;
+          --accent: #93d5b8;
+          --button-text: #10251c;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100svh;
+        display: grid;
+        align-items: center;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: system-ui, sans-serif;
+        line-height: 1.8;
+      }
+      main { width: min(100%, 47rem); margin-inline: auto; padding: 4rem clamp(1.25rem, 6vw, 4rem); }
+      h1 { margin: 0; font-size: clamp(1.75rem, 4vw, 2.75rem); line-height: 1.5; letter-spacing: -.025em; }
+      p { margin: 1.25rem 0 2rem; color: var(--muted); }
+      nav { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem; }
+      a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--accent); font-weight: 600; text-underline-offset: .22em; }
+      a:first-child { padding: .45rem 1.15rem; border-radius: .5rem; background: var(--accent); color: var(--button-text); text-decoration: none; }
+      a:first-child:hover { text-decoration: underline; }
+      a:focus-visible { outline: .2rem solid var(--accent); outline-offset: .25rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Aiquis UIのカタログは<br>Astryxに移行しました</h1>
+      <p>コンポーネントの使い方や実装例は、Astryxの公式ドキュメントで確認できます。</p>
+      <nav aria-label="Astryxの公式リンク">
+        <a href="https://astryx.atmeta.com/">公式ドキュメントを見る</a>
+        <a href="https://github.com/meta/astryx">GitHubでソースコードを見る</a>
+      </nav>
+    </main>
+  </body>
+</html>

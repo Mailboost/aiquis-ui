@@ -1,4 +1,4 @@
-name: Build and publish UI catalogue
+name: Publish the Astryx migration notice
 
 on:
   push:
@@ -18,19 +18,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: npm
-      - run: npm ci --ignore-scripts
-      - run: npm run typecheck
-      - run: npm run build
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}/
-      - run: node scripts/export-pages.mjs
+      - name: Build the migration pages
+        run: python3 scripts/build-pages.py
+      - name: Check all 77 public pages
+        run: |
+          test "$(find dist -name index.html | wc -l)" -eq 77
+          while IFS= read -r route; do
+            cmp index.html "dist/$route/index.html"
+          done < catalog-paths.txt
+          cmp index.html dist/index.html
+          cmp index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: apps/catalog/dist
+          path: dist
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
