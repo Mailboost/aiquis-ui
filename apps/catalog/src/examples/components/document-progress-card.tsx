@@ -1,4 +1,4 @@
-import { DocumentProgressCard } from "@mailboost/erpboost-ui";
+import { DocumentProgressCard } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

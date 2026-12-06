@@ -1,4 +1,4 @@
-import { Menu } from "@mailboost/erpboost-ui";
+import { Menu } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

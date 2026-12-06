@@ -7,7 +7,7 @@ import {
   Select,
   useDataTable,
   createColumnHelper,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { BulkActionsBar } from "./patterns__bulk-actions-bar/BulkActionsBar";
 import { GridView, sampleCards } from "./patterns__grid-view/GridView";
 import { DatatableInlineEdit } from "./patterns__datatable-inline-edit/DatatableInlineEdit";

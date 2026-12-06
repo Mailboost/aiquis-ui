@@ -3,7 +3,7 @@ import {
   Button,
   Layout,
   defineI18nLabels,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 const labels = defineI18nLabels({
   en: {

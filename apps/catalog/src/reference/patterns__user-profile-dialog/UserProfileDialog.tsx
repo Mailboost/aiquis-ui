@@ -9,7 +9,7 @@ import {
   Field,
   Input,
   Select,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { Textarea } from "../shared/textarea";
 import { cn } from "@/lib/utils";
 

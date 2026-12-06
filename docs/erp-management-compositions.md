@@ -1,6 +1,6 @@
 # Management presentation compositions
 
-These additions keep all pre-existing component implementations and styles unchanged. Import the root package or the three subpaths together with `@mailboost/erpboost-ui/styles`.
+These additions keep all pre-existing component implementations and styles unchanged. Import the root package or the three subpaths together with `@mailboost/aiquis-ui/styles`.
 
 | Subpath | Presentation responsibilities | Consumer responsibilities |
 | --- | --- | --- |

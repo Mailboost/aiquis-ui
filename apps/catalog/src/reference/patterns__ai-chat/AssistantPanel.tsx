@@ -10,7 +10,7 @@ import {
   RefreshCw,
   Sparkles,
 } from "lucide-react";
-import { Badge, Button, Menu } from "@mailboost/erpboost-ui";
+import { Badge, Button, Menu } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 import { Action, Actions } from "./Actions";
 import { ChatHistory } from "./ChatHistory";

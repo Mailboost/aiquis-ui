@@ -9,7 +9,7 @@ import {
   useMemo,
   useState,
 } from "react";
-import { Button, Tabs } from "@mailboost/erpboost-ui";
+import { Button, Tabs } from "@mailboost/aiquis-ui";
 import { Gantt, ViewMode, type Task } from "gantt-task-react";
 import { Calendar as CalendarRowIcon } from "lucide-react";
 import {

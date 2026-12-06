@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { WorkflowGraph, type WorkflowGraphStep } from "@mailboost/erpboost-ui";
+import { WorkflowGraph, type WorkflowGraphStep } from "@mailboost/aiquis-ui";
 const steps: WorkflowGraphStep[] = [
   {
     id: "customers",

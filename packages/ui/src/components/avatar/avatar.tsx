@@ -29,7 +29,7 @@ type AvatarProps = React.ComponentProps<typeof BaseAvatar.Root> &
  *
  * @example
  * ```tsx
- * import { Avatar } from "@mailboost/erpboost-ui";
+ * import { Avatar } from "@mailboost/aiquis-ui";
  *
  * <Avatar.Root>
  *   <Avatar.Image src="/user.png" alt="User" />

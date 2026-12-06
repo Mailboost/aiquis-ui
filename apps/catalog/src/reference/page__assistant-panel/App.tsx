@@ -5,7 +5,7 @@ import {
   SidebarGroup,
   SidebarItem,
   SidebarLayout,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { AssistantPanelScreen } from "./AssistantPanelScreen";
 
 // Composition example: mount the page body inside app-shell's SidebarLayout.

@@ -4,7 +4,7 @@
 // in `frontend-shared/components/ui/file-preview.tsx` fetches blobs through
 // an auth-aware client; for the catalogue we just consume URLs directly so
 // the component is self-contained.
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import {
   Download,
   FileText,

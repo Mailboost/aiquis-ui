@@ -1,4 +1,4 @@
-import { ActivityCard } from "@mailboost/erpboost-ui";
+import { ActivityCard } from "@mailboost/aiquis-ui";
 
 const items = [
   {

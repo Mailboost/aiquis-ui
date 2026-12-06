@@ -1,4 +1,4 @@
-import { Avatar } from "@mailboost/erpboost-ui";
+import { Avatar } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

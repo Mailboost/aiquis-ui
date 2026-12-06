@@ -12,8 +12,8 @@ import {
   Layout,
   Tabs,
   useDataTable,
-} from "@mailboost/erpboost-ui";
-import type { Column } from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
+import type { Column } from "@mailboost/aiquis-ui";
 
 const supplier = {
   id: "s-001",

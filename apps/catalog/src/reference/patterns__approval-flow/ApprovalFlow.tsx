@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/approval-flow
 import { useState } from "react";
-import { Alert, Badge, Button, Card } from "@mailboost/erpboost-ui";
+import { Alert, Badge, Button, Card } from "@mailboost/aiquis-ui";
 import { Check, RotateCcw } from "lucide-react";
 
 type StepStatus = "APPROVED" | "PENDING" | "WAITING" | "RETURNED";

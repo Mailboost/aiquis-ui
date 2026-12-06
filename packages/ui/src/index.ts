@@ -116,7 +116,7 @@ export {
 //
 // Withheld: router construction (`createBrowserRouter`, `RouterProvider`,
 // `MemoryRouter`, `Routes`, `Route`), available for tests from
-// `@mailboost/erpboost-ui/testing`; and the data-router APIs
+// `@mailboost/aiquis-ui/testing`; and the data-router APIs
 // (`useLoaderData`, `Form`, `useSubmit`, `useFetcher`), which AppShell does not
 // wire up. Missing something? Add it here rather than in an app's dependencies.
 export {

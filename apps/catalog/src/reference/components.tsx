@@ -41,7 +41,7 @@ import {
   Tabs,
   Tooltip,
   parseDate,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import {
   Check,
   ChevronDown,

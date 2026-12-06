@@ -1,6 +1,6 @@
 # Retrieval failure and retry presentation
 
-`@mailboost/erpboost-ui/retry-notice` exports RetryNotice, composing unchanged Alert and Button components. The caller supplies error children, retryLabel, onRetry, retrying and optional retryDisabled. It performs no data access, error parsing or automatic retries. Retry uses a native type=button so it does not submit an enclosing form, and pending/disabled states block the action.
+`@mailboost/aiquis-ui/retry-notice` exports RetryNotice, composing unchanged Alert and Button components. The caller supplies error children, retryLabel, onRetry, retrying and optional retryDisabled. It performs no data access, error parsing or automatic retries. Retry uses a native type=button so it does not submit an enclosing form, and pending/disabled states block the action.
 
 Long errors wrap and scroll in a keyboard-focusable message area, keeping the retry action outside that scroll region. Text remains escaped by React; the pending icon respects reduced motion. A caller can provide role=group where an outer error region already announces the failure.
 

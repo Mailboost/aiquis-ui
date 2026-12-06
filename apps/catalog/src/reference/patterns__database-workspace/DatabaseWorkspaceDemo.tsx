@@ -6,7 +6,7 @@ import {
   Button,
   ErdDiagram,
   type ErdSchema,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 const schema: ErdSchema = {
   models: [

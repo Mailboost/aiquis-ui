@@ -1,4 +1,4 @@
-import { Layout } from "@mailboost/erpboost-ui";
+import { Layout } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

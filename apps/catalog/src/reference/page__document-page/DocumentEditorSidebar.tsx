@@ -7,7 +7,7 @@ import {
   FolderOpen,
   Plus,
 } from "lucide-react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 import type { WikiDocSnapshot } from "./documentPageRegistry";
 

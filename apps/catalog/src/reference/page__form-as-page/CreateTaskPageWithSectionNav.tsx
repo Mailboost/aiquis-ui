@@ -9,7 +9,7 @@ import {
   Input,
   Layout,
   Select,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { Textarea } from "../shared/textarea";
 import { useSectionScrollSpy } from "../shared/use-section-scroll-spy";
 

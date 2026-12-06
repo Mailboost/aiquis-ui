@@ -19,7 +19,7 @@ import {
   useRef,
   useState,
 } from "react";
-import { Button, Menu } from "@mailboost/erpboost-ui";
+import { Button, Menu } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 import { Loader } from "./Loader";
 

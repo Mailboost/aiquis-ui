@@ -1,6 +1,6 @@
 # Detail and property presentation compositions
 
-Additive modules built over unchanged RecordPanel, Tabs and Fieldset. Existing component implementations and styles, including earlier extraction rounds, remain unchanged. Import either subpath or the root API and include `@mailboost/erpboost-ui/styles`.
+Additive modules built over unchanged RecordPanel, Tabs and Fieldset. Existing component implementations and styles, including earlier extraction rounds, remain unchanged. Import either subpath or the root API and include `@mailboost/aiquis-ui/styles`.
 
 | Subpath | Shared presentation | Application-owned behavior |
 | --- | --- | --- |

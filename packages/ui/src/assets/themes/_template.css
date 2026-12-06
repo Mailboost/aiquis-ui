@@ -13,8 +13,8 @@
  *    from `default.css` for neutral palettes, or from `bloom.css` / `cream.css`
  *    as a starting point for branded shells. Set both modes.
  * 5. Optional: section 4 (PALETTE) — radius, chart hues, shadow tint.
- * 6. Import `@mailboost/erpboost-ui/themes/{name}` after
- *    `@mailboost/erpboost-ui/styles` in the consuming app.
+ * 6. Import `@mailboost/aiquis-ui/themes/{name}` after
+ *    `@mailboost/aiquis-ui/styles` in the consuming app.
  *
  * DO NOT SET (inherited from `:root` in default.css):
  *   --ring, --sidebar-*, --backdrop, --primitive-* (colour scales), --status-*, --alert-*,

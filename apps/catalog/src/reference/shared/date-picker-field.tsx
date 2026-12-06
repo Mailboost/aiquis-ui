@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Button, Input } from "@mailboost/erpboost-ui";
+import { Button, Input } from "@mailboost/aiquis-ui";
 import {
   Calendar as CalendarIcon,
   ChevronLeft,

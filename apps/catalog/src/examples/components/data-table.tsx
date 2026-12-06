@@ -5,7 +5,7 @@ import {
   aggregations,
   createColumnHelper,
   useDataTable,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 export function ColumnFooters() {
   type Line = { id: string; item: string; quantity: number | null };

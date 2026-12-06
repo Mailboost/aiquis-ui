@@ -11,7 +11,7 @@ type InputProps = React.ComponentProps<"input">;
  *
  * @example
  * ```tsx
- * import { Input } from "@mailboost/erpboost-ui";
+ * import { Input } from "@mailboost/aiquis-ui";
  *
  * <Input type="text" placeholder="Enter your name" />
  * <Input type="email" disabled />

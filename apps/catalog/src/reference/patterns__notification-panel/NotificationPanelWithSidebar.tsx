@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/notification-panel
 import { useEffect, useRef, useState } from "react";
-import { Button, SidebarGroup } from "@mailboost/erpboost-ui";
+import { Button, SidebarGroup } from "@mailboost/aiquis-ui";
 import { Bell } from "lucide-react";
 import { NotificationPanel, sampleNotifications } from "./NotificationPanel";
 

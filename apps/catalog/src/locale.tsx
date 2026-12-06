@@ -6,10 +6,12 @@ import {
   type ReactNode,
 } from "react";
 type Language = "en" | "ja";
-const languageKey = "erpboost-ui-language";
+const languageKey = "aiquis-ui-language";
+const previousLanguageKey = "erpboost-ui-language";
 function readLanguage(): Language {
   try {
-    return localStorage.getItem(languageKey) === "ja" ? "ja" : "en";
+    const saved = localStorage.getItem(languageKey) ?? localStorage.getItem(previousLanguageKey);
+    return saved === "ja" ? "ja" : "en";
   } catch {
     return "en";
   }
@@ -25,7 +27,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   }, [language]);
   useEffect(() => {
     const handleStorage = (event: StorageEvent) => {
-      if (event.key === languageKey || event.key === null)
+      if (event.key === languageKey || event.key === previousLanguageKey || event.key === null)
         updateLanguage(readLanguage());
     };
     window.addEventListener("storage", handleStorage);

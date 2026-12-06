@@ -1,5 +1,5 @@
 // Reference example: https://ui.tailor.tech/patterns/bulk-actions-bar
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 
 type Props = {

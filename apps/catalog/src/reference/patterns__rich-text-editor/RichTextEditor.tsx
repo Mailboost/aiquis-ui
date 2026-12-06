@@ -23,7 +23,7 @@ import {
   Table as TableIcon,
   Underline as UnderlineIcon,
 } from "lucide-react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 
 // ---------------------------------------------------------------------------
 // Types

@@ -10,8 +10,8 @@ import {
   createColumnHelper,
   useCollectionVariables,
   useDataTable,
-} from "@mailboost/erpboost-ui";
-import type { PageInfo, PaginationVariables } from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
+import type { PageInfo, PaginationVariables } from "@mailboost/aiquis-ui";
 import { LayoutGrid, List as ListIcon } from "lucide-react";
 import { Checkbox } from "../shared/checkbox";
 import { BulkActionsBar } from "../patterns__bulk-actions-bar/BulkActionsBar";

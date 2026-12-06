@@ -6,7 +6,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { PanelLeft } from "lucide-react";
 const ParentPreviewFrame = createContext<ReactNode | undefined>(undefined);
 export function PageFrame({

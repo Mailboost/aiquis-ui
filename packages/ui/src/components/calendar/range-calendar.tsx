@@ -39,7 +39,7 @@ export interface RangeCalendarProps<T extends DateValue = DateValue> {
  *
  * @example
  * ```tsx
- * import { RangeCalendar, type DateRange } from "@mailboost/erpboost-ui";
+ * import { RangeCalendar, type DateRange } from "@mailboost/aiquis-ui";
  *
  * const [range, setRange] = useState<DateRange | null>(null);
  * <RangeCalendar aria-label="Stay dates" value={range} onChange={setRange} />

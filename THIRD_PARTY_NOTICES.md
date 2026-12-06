@@ -7,7 +7,7 @@ The catalogue application and page/pattern compositions are maintained by Mailbo
 The reference examples in `apps/catalog/src/reference` adapt the publicly exposed
 "Copy as Markdown" / "Code" examples at https://ui.tailor.tech/ (observed
 2026-10-27). Each example retains its originating page URL. Imports and runtime
-integration are adapted to ERPboost UI. These are public example excerpts, not
+integration are adapted to Aiquis UI. These are public example excerpts, not
 access to Tailor's private catalogue application repository. The upstream MIT
 license noted above applies to the AppShell implementation and its public
 repository examples; the hosted catalogue examples are separately attributed.

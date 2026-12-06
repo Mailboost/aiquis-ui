@@ -1,4 +1,4 @@
-import { Text } from "@mailboost/erpboost-ui";
+import { Text } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

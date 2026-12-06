@@ -1,4 +1,4 @@
-import { Button, Dialog } from "@mailboost/erpboost-ui";
+import { Button, Dialog } from "@mailboost/aiquis-ui";
 
 export function InteractionConfirm() {
   return (

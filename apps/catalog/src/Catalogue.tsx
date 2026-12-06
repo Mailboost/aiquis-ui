@@ -1,7 +1,7 @@
 import primitiveLinks from "./reference/primitive-links.json";
 import referenceContent from "./reference/metadata.json";
 import { Fragment, lazy, Suspense, useState } from "react";
-import { Badge, Button, Link, Tabs } from "@mailboost/erpboost-ui";
+import { Badge, Button, Link, Tabs } from "@mailboost/aiquis-ui";
 import {
   Check,
   Copy,
@@ -47,11 +47,11 @@ export function HomePage() {
   const { t } = useLocale();
   return (
     <main className="catalogue reference-page">
-      <h1>{t("UI Catalogue", "UI カタログ")}</h1>
+      <h1>{t("Aiquis UI Catalogue", "Aiquis UI カタログ")}</h1>
       <p className="intro">
         {t(
-          "Reference for @mailboost/erpboost-ui: primitives under Components, full-screen samples under Pages, and composite UI under Patterns. Start from the cards below or the sidebar.",
-          "@mailboost/erpboost-ui の参照サイトです。コンポーネント単体・ページ単位の見本・primitive を組み合わせたパターンを置いています。下のカードかサイドバーから進んでください。",
+          "Reference for @mailboost/aiquis-ui: primitives under Components, full-screen samples under Pages, and composite UI under Patterns. Start from the cards below or the sidebar.",
+          "@mailboost/aiquis-ui の参照サイトです。コンポーネント単体・ページ単位の見本・primitive を組み合わせたパターンを置いています。下のカードかサイドバーから進んでください。",
         )}
       </p>
       <nav

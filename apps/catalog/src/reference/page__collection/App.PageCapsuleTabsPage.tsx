@@ -5,7 +5,7 @@ import {
   SidebarGroup,
   SidebarItem,
   SidebarLayout,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { PageCapsuleTabsPage } from "./PageCapsuleTabsPage";
 
 // Composition example: mount the page body inside app-shell's SidebarLayout.

@@ -1,6 +1,6 @@
 # Record loading compositions
 
-`@mailboost/erpboost-ui/record-loading` adds decorative loading shapes. Existing Skeleton, LoadingPlaceholder, Table, FormGrid, DetailTable and Card implementations remain unchanged.
+`@mailboost/aiquis-ui/record-loading` adds decorative loading shapes. Existing Skeleton, LoadingPlaceholder, Table, FormGrid, DetailTable and Card implementations remain unchanged.
 
 - `TableLoadingRows`: render directly in `Table.Body`. Supply keyed columns, optional shape/width/cellClassName and `rows` (default 8). `shape="empty"` keeps action columns empty. It emits semantic `tr`/`td` elements hidden from assistive technology.
 - `FormLoadingFields`: supply keyed string labels with `input`, `lookup` or `textarea` shapes and optional `fullWidth`. Uses FormGrid's container-based responsive layout and creates no inputs or linked form labels.

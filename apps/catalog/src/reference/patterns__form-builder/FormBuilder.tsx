@@ -4,7 +4,7 @@ import {
   Badge,
   Button,
   Form,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import {
   AlignLeft,
   Asterisk,

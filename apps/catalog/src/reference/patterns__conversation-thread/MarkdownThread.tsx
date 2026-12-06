@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/conversation-thread
 import { useState, type ReactNode } from "react";
-import { Avatar, Badge, Button } from "@mailboost/erpboost-ui";
+import { Avatar, Badge, Button } from "@mailboost/aiquis-ui";
 import { ThreadComposer } from "../patterns__thread-composer/ThreadComposer";
 import { ConversationThreadPanel } from "./ConversationThreadPanel";
 import { Textarea } from "../shared/textarea";

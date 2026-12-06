@@ -10,7 +10,7 @@ import {
   Tabs,
   createColumnHelper,
   useDataTable,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { LayoutGrid, Table2 } from "lucide-react";
 import { RightSheet } from "../patterns__right-sheet-custom/RightSheet";
 import {

@@ -6,7 +6,7 @@ import {
   Button,
   useAttachment,
   type AttachmentItem,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { Paperclip, X } from "lucide-react";
 import { ThreadComposer } from "../patterns__thread-composer/ThreadComposer";
 import { ConversationThreadPanel } from "./ConversationThreadPanel";

@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/approval-route-builder
 import { Fragment, useMemo, useState, type DragEvent } from "react";
-import { Button, Card, Combobox, Select } from "@mailboost/erpboost-ui";
+import { Button, Card, Combobox, Select } from "@mailboost/aiquis-ui";
 import {
   ArrowDown,
   Braces,

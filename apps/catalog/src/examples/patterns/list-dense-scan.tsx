@@ -5,8 +5,8 @@ import {
   Input,
   Layout,
   useDataTable,
-} from "@mailboost/erpboost-ui";
-import type { Column } from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
+import type { Column } from "@mailboost/aiquis-ui";
 
 type Order = {
   id: string;

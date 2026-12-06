@@ -107,7 +107,7 @@ export const redirectTo = (to: string): GuardResult => ({
  *
  * @example
  * ```tsx
- * import { useRouteError } from "@mailboost/erpboost-ui";
+ * import { useRouteError } from "@mailboost/aiquis-ui";
  *
  * const MyErrorBoundary = () => {
  *   const error = useRouteError() as Error;

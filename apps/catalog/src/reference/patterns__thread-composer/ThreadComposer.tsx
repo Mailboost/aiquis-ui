@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/thread-composer
 import { type ReactNode, useId } from "react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { Checkbox } from "../shared/checkbox";
 import { Textarea } from "../shared/textarea";
 

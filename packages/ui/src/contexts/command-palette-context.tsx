@@ -282,7 +282,7 @@ export function useCommandPaletteDispatch(): DispatchContextValue {
  *
  * @example
  * ```tsx
- * import { useRegisterCommandPaletteActions } from "@mailboost/erpboost-ui";
+ * import { useRegisterCommandPaletteActions } from "@mailboost/aiquis-ui";
  *
  * function MyComponent() {
  *   useRegisterCommandPaletteActions("My Page", [

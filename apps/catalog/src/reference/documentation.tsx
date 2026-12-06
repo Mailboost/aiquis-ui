@@ -6,7 +6,7 @@ import {
   SidebarItem,
   SidebarSeparator,
   useTheme,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 const Doc = ({
   title,
   description,

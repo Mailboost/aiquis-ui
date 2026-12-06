@@ -6,7 +6,7 @@ import {
   Card,
   Input,
   Select,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import {
   Check,
   GripVertical,

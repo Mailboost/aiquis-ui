@@ -23,7 +23,7 @@ export { AppShellConfigContext, useAppShellConfig } from "./appshell-config-cont
  *
  * @example
  * ```typescript
- * declare module "@mailboost/erpboost-ui" {
+ * declare module "@mailboost/aiquis-ui" {
  *   interface AppShellRegister {
  *     contextData: {
  *       apiClient: ApiClient;

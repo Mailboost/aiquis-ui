@@ -1,4 +1,4 @@
-import { MetricCard } from "@mailboost/erpboost-ui";
+import { MetricCard } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

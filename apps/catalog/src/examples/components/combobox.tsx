@@ -1,4 +1,4 @@
-import { Combobox } from "@mailboost/erpboost-ui";
+import { Combobox } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

@@ -1,12 +1,12 @@
 {
-  "name": "@mailboost/erpboost-ui",
+  "name": "@mailboost/aiquis-ui",
   "version": "0.1.0",
   "type": "module",
   "description": "Mailboost React components and application shell",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Mailboost/erpboost-ui.git",
+    "url": "https://github.com/Mailboost/aiquis-ui.git",
     "directory": "packages/ui"
   },
   "files": [
@@ -18,7 +18,7 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./styles": "./dist/erpboost-ui.css",
+    "./styles": "./dist/aiquis-ui.css",
     "./button": {
       "types": "./dist/components/button/index.d.ts",
       "import": "./dist/button.js"

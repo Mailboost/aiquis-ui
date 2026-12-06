@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/page/email
 import { useState } from "react";
-import { Avatar, Badge, Button } from "@mailboost/erpboost-ui";
+import { Avatar, Badge, Button } from "@mailboost/aiquis-ui";
 import {
   Archive,
   CornerUpLeft,

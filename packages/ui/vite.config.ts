@@ -76,7 +76,7 @@ export default defineConfig({
 
       },
       formats: ["es"],
-      cssFileName: "erpboost-ui",
+      cssFileName: "aiquis-ui",
     },
     rollupOptions: {
       external: (id) =>

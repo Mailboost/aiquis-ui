@@ -5,7 +5,7 @@ import {
   Textarea,
   Layout,
   Select,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 const CATEGORIES = ["Electronics", "Furniture", "Clothing", "Food"];
 

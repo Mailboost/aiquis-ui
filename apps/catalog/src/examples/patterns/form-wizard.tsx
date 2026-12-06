@@ -8,7 +8,7 @@ import {
   Form,
   Layout,
   Select,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 const OWNERS = ["Tanaka", "Sato", "Suzuki", "Yamada"];
 const STEPS = ["Basic info", "Assignment", "Schedule", "Review"] as const;

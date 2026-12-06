@@ -59,7 +59,7 @@ type TextProps = React.HTMLAttributes<HTMLElement> &
  *
  * @example
  * ```tsx
- * import { Text } from "@mailboost/erpboost-ui";
+ * import { Text } from "@mailboost/aiquis-ui";
  *
  * <Text variant="heading-md" render={<h3 />}>Line items</Text>
  * <Text variant="body-md" className="text-muted-foreground">Orders sent this month.</Text>

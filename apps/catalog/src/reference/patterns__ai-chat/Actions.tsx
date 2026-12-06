@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/ai-chat
 import type { ComponentProps } from "react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 
 // Icon-button row rendered under a finished assistant message (adapted from

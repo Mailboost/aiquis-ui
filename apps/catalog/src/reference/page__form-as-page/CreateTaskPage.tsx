@@ -9,7 +9,7 @@ import {
   Input,
   Layout,
   Select,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { Textarea } from "../shared/textarea";
 
 const owners = ["Tanaka", "Sato", "Suzuki", "Yamada"];

@@ -1,4 +1,4 @@
-import { DescriptionCard } from "@mailboost/erpboost-ui";
+import { DescriptionCard } from "@mailboost/aiquis-ui";
 
 const orderData = {
   orderNumber: "ORD-12345",

@@ -18,7 +18,7 @@ import {
   Fieldset,
   FileList,
   Input,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 /** Explicit JSX composition. No auth, APIs, schema forms or business operations. */
 export function ContextDetailsDemo() {
