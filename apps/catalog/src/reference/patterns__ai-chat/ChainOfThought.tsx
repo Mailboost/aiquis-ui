@@ -7,7 +7,7 @@ import {
   type ComponentProps,
 } from "react";
 import { ChevronDown, ListTree, type LucideIcon } from "lucide-react";
-import { Badge } from "@mailboost/erpboost-ui";
+import { Badge } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 
 // Structured step timeline for agentic answers (adapted from AI Elements'

@@ -10,7 +10,7 @@ import {
   Select,
   Sheet,
   Table,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { Checkbox } from "../shared/checkbox";
 import { Textarea } from "../shared/textarea";
 

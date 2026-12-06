@@ -7,7 +7,7 @@ import {
   type Column,
   type SelectionAction,
   type SelectionActionHelpers,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 type Order = {
   id: string;

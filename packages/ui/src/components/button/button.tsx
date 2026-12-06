@@ -49,7 +49,7 @@ type ButtonProps = React.ComponentProps<"button"> &
  *
  * @example
  * ```tsx
- * import { Button } from "@mailboost/erpboost-ui";
+ * import { Button } from "@mailboost/aiquis-ui";
  *
  * <Button variant="default">Click me</Button>
  * <Button variant="outline" size="sm">Small</Button>

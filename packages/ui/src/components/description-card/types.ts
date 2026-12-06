@@ -11,7 +11,7 @@ import type { BadgeVariant } from "../badge-list";
 export type FieldType = "text" | "badge" | "money" | "date" | "link" | "address" | "reference";
 
 /**
- * @deprecated Use `BadgeVariant` from `@mailboost/erpboost-ui` instead.
+ * @deprecated Use `BadgeVariant` from `@mailboost/aiquis-ui` instead.
  */
 export type BadgeVariantType = BadgeVariant;
 

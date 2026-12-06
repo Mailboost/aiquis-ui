@@ -12,7 +12,7 @@ import {
   Button,
   Dialog,
   Sheet,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { FileCode2, FolderOpen, Workflow, X } from "lucide-react";
 export function CodeWorkspaceDemo() {
   const [code, setCode] = useState("def run():\n    return []\n"),

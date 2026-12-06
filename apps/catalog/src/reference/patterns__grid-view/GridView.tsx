@@ -1,5 +1,5 @@
 // Reference example: https://ui.tailor.tech/patterns/grid-view
-import { Badge } from "@mailboost/erpboost-ui";
+import { Badge } from "@mailboost/aiquis-ui";
 
 type Card = {
   id: string;

@@ -1,6 +1,6 @@
 # ERP presentation compositions
 
-These are additive compositions of the existing components. Existing Button, Table, Dialog, Sheet, Skeleton, WorkflowNode, providers and their appearance are unchanged. Import `@mailboost/erpboost-ui/styles` once as usual. The additions work without AppShell authentication or routing.
+These are additive compositions of the existing components. Existing Button, Table, Dialog, Sheet, Skeleton, WorkflowNode, providers and their appearance are unchanged. Import `@mailboost/aiquis-ui/styles` once as usual. The additions work without AppShell authentication or routing.
 
 - `EditableGrid` (`/editable-grid`): typed column metadata, compound row identity, selection, filtering, sorting, resizing, frozen columns, pagination and keyboard navigation. The consumer supplies `renderEditor`, `onSaveCell`, `onDelete`, and row/open/schema callbacks. Exact numeric strings remain strings. The component has no HTTP, GraphQL, database schema or authorization dependency. `rowKey` and `rowLimit` are explicit consumer inputs; reserved application columns are filtered in the adapter.
 - `RecordPanel`, `RecordPanelBody`, `RecordPanelFooter`, `RecordEditor` (`/record-panel`): existing Dialog/Sheet compositions with scroll regions, initial focus, busy-close guards and optional dirty-record confirmation. Width and portal container are explicit props. The consumer provides fields, validation, persistence and title. Closing a dirty editor never saves it automatically.

@@ -1,4 +1,4 @@
-import { Button, Tooltip } from "@mailboost/erpboost-ui";
+import { Button, Tooltip } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

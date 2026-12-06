@@ -1,8 +1,8 @@
-# ERPboost UI
+# Aiquis UI
 
 Mailboost の React コンポーネント、ページテンプレート、UIパターンと、実際に操作できるカタログを管理するリポジトリです。
 
-**カタログ:** https://mailboost.github.io/erpboost-ui/
+**カタログ:** https://mailboost.github.io/aiquis-ui/
 
 Tailor UI Catalogue の Components・Pages・Patterns という構成と操作を参考にしています。コンポーネント本体は公開 MIT ライセンスの [Tailor AppShell](https://github.com/tailor-platform/app-shell) を基に、このリポジトリ内で管理します。出典・ライセンス・基準コミットは [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) に記載しています。Tailor の非公開カタログのソースを複製したものではありません。
 
@@ -29,7 +29,7 @@ packages/ui/
   src/components/       コンポーネント本体
   src/contexts/         テーマ・言語・アプリケーションの共有状態
   src/assets/           デザイントークン
-  src/index.ts          @mailboost/erpboost-ui の公開API
+  src/index.ts          @mailboost/aiquis-ui の公開API
 apps/catalog/
   src/registry.ts       サイドバーとURLの定義
   src/examples/         コンポーネントの使用例
@@ -44,21 +44,21 @@ scripts/export-pages.mjs  GitHub Pages の各URLにHTMLを出力
 このリポジトリ内では npm workspace として参照しています。
 
 ```tsx
-import { Button, Input, Sheet } from "@mailboost/erpboost-ui";
-import "@mailboost/erpboost-ui/styles";
+import { Button, Input, Sheet } from "@mailboost/aiquis-ui";
+import "@mailboost/aiquis-ui/styles";
 ```
 
-`npm run build -w @mailboost/erpboost-ui` で ESM・型定義・CSS が `packages/ui/dist/` に出力されます。`npm pack -w @mailboost/erpboost-ui` で、他プロジェクトに導入するためのパッケージを作れます。npm レジストリへの公開はまだ行っていません。React 19 を使用します。
+`npm run build -w @mailboost/aiquis-ui` で ESM・型定義・CSS が `packages/ui/dist/` に出力されます。`npm pack -w @mailboost/aiquis-ui` で、他プロジェクトに導入するためのパッケージを作れます。npm レジストリへの公開はまだ行っていません。React 19 を使用します。
 
 既存アプリに共通部品だけを導入する場合は、個別の入口を使えます。AppShell・認証・ルーターを置き換える必要はありません。スタイルは引き続き明示的に読み込みます。
 
 ```tsx
-import { Button } from "@mailboost/erpboost-ui/button";
-import { Input } from "@mailboost/erpboost-ui/input";
-import { Textarea } from "@mailboost/erpboost-ui/textarea";
-import { Table } from "@mailboost/erpboost-ui/table";
-import { Spinner } from "@mailboost/erpboost-ui/spinner";
-import "@mailboost/erpboost-ui/styles";
+import { Button } from "@mailboost/aiquis-ui/button";
+import { Input } from "@mailboost/aiquis-ui/input";
+import { Textarea } from "@mailboost/aiquis-ui/textarea";
+import { Table } from "@mailboost/aiquis-ui/table";
+import { Spinner } from "@mailboost/aiquis-ui/spinner";
+import "@mailboost/aiquis-ui/styles";
 ```
 
 これらはルートの公開APIと同じ実装です。React 19の要件は変わりません。
@@ -106,7 +106,7 @@ while saving or checking unsaved changes). Defaults preserve the existing API.
 Set the language of standalone controls with the existing locale context:
 
 ```tsx
-import { LocaleProvider } from "@mailboost/erpboost-ui/locale-provider";
+import { LocaleProvider } from "@mailboost/aiquis-ui/locale-provider";
 
 <LocaleProvider locale="ja-JP">
   <DatabaseWorkspace {...workspaceProps}>{grid}</DatabaseWorkspace>
@@ -118,7 +118,7 @@ import { LocaleProvider } from "@mailboost/erpboost-ui/locale-provider";
 ### ER diagram
 
 ```tsx
-import { ErdDiagram } from "@mailboost/erpboost-ui/erd-diagram";
+import { ErdDiagram } from "@mailboost/aiquis-ui/erd-diagram";
 
 <div style={{ height: 600 }}>
   <ErdDiagram
@@ -143,7 +143,7 @@ New components use the existing Card, Text, Button and Toolbar appearance. CellE
 
 ### ERPboost header
 
-`ErpHeader` from `@mailboost/erpboost-ui/erp-header` displays fixed `brand`, `organization` and `connection` JSX slots. Pass `ErpHeader.Trigger` to the existing `Combobox.Parts.Trigger` render prop; `ErpHeader.Loading` supplies an accessible loading placeholder with reduced-motion support. Layout and loading placeholders use the existing `astw:` Tailwind utilities, including `animate-pulse` and `motion-reduce:animate-none`; no dedicated CSS is required. Selection, permissions, loading and API requests remain in the app. Existing GlobalHeader, Button and Combobox implementations are unchanged. See `/patterns/erp-header` for a controlled example.
+`ErpHeader` from `@mailboost/aiquis-ui/erp-header` displays fixed `brand`, `organization` and `connection` JSX slots. Pass `ErpHeader.Trigger` to the existing `Combobox.Parts.Trigger` render prop; `ErpHeader.Loading` supplies an accessible loading placeholder with reduced-motion support. Layout and loading placeholders use the existing `astw:` Tailwind utilities, including `animate-pulse` and `motion-reduce:animate-none`; no dedicated CSS is required. Selection, permissions, loading and API requests remain in the app. Existing GlobalHeader, Button and Combobox implementations are unchanged. See `/patterns/erp-header` for a controlled example.
 
 ERPBoost向けに追加した編集グリッド・レコードパネル・読み込みレイアウト・ワークフローグラフは [ERP presentation compositions](docs/erp-presentation-compositions.md) を参照してください。
 

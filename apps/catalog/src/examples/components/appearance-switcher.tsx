@@ -1,4 +1,4 @@
-import { AppearanceSwitcher } from "@mailboost/erpboost-ui";
+import { AppearanceSwitcher } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return <AppearanceSwitcher />;

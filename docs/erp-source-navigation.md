@@ -1,6 +1,6 @@
 # Source navigation composition
 
-`@mailboost/erpboost-ui/source-navigation` exports SourceNavigation.Files and SourceNavigation.Tabs. Both consume the same readonly SourceFile list, selected name and onValueChange handler. Files composes existing CodeWorkspace, FileList, Button and Tooltip; Tabs composes CodeWorkspace.EditorTabs and Tabs. Existing primitives and CSS remain unchanged.
+`@mailboost/aiquis-ui/source-navigation` exports SourceNavigation.Files and SourceNavigation.Tabs. Both consume the same readonly SourceFile list, selected name and onValueChange handler. Files composes existing CodeWorkspace, FileList, Button and Tooltip; Tabs composes CodeWorkspace.EditorTabs and Tabs. Existing primitives and CSS remain unchanged.
 
 The caller supplies add/remove labels and callbacks, disabled action state, group/title, runtime metadata, tooltip container and optional inline editor content. Removal is only offered for files explicitly marked removable. File names are passed through exactly and rendered as text. Native action buttons do not submit a parent form; disabling mutations leaves file selection available.
 

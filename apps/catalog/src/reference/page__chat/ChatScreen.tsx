@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/page/chat
 import { useMemo, useState } from "react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { Textarea } from "../shared/textarea";
 import {
   Compass,

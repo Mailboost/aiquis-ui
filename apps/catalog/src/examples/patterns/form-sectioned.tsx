@@ -6,7 +6,7 @@ import {
   Fieldset,
   Form,
   Layout,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 const CURRENCIES = ["USD", "EUR", "GBP", "JPY"];
 

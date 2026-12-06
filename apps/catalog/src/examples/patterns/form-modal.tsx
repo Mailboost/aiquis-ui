@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { Button, Dialog, Field, Form, Layout } from "@mailboost/erpboost-ui";
+import { Button, Dialog, Field, Form, Layout } from "@mailboost/aiquis-ui";
 
 type AddressDraft = {
   label: string;

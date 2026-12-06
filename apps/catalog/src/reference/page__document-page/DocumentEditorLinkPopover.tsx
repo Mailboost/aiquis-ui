@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Editor } from "@tiptap/react";
 import { ExternalLink, FileText, Link2, Link2Off } from "lucide-react";
-import { Button, Input, Tabs, Tooltip } from "@mailboost/erpboost-ui";
+import { Button, Input, Tabs, Tooltip } from "@mailboost/aiquis-ui";
 import {
   Popover,
   PopoverContent,

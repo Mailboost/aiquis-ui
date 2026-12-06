@@ -12,7 +12,7 @@ import {
   useOpenCommandPalette,
   defineModule,
   defineResource,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { Search } from "lucide-react";
 import { entries, sections, routeOf } from "./registry";
 import { CategoryPage, EntryPage, HomePage } from "./Catalogue";
@@ -41,7 +41,7 @@ function CatalogueApp() {
         path: "",
         meta: {
           title: (locale) =>
-            locale.startsWith("ja") ? "UI カタログ" : "UI Catalogue",
+            locale.startsWith("ja") ? "Aiquis UI カタログ" : "Aiquis UI Catalogue",
         },
         component: HomePage,
         resources: [],
@@ -74,7 +74,7 @@ function CatalogueApp() {
   const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   return (
     <AppShell
-      title={t("UI Catalogue", "UI カタログ")}
+      title={t("Aiquis UI Catalogue", "Aiquis UI カタログ")}
       locale={language}
       timeZone="Asia/Tokyo"
       basePath={base.replace(/^\//, "")}
@@ -95,7 +95,7 @@ function CatalogueApp() {
               header={
                 <Link className="catalogue-brand" to="/">
                   <img src={`${base}/icon.svg`} alt="" />
-                  <strong>{t("UI Catalogue", "UI カタログ")}</strong>
+                  <strong>{t("Aiquis UI Catalogue", "Aiquis UI カタログ")}</strong>
                 </Link>
               }
               footer={
@@ -145,14 +145,14 @@ function CatalogueApp() {
                         key={entry.slug}
                         to={routeOf(entry)}
                         icon={
-                          entry.origin === "erpboost" ? (
+                          entry.origin === "aiquis" ? (
                             <span
                               role="img"
                               aria-label={t(
-                                "ERPBoost original",
-                                "ERPBoost独自",
+                                "Aiquis UI original",
+                                "Aiquis UI独自",
                               )}
-                              title={t("ERPBoost original", "ERPBoost独自")}
+                              title={t("Aiquis UI original", "Aiquis UI独自")}
                               className="size-1.5 shrink-0 rounded-full bg-blue-500 dark:bg-blue-400 group-data-[collapsible=icon]:mx-auto"
                             />
                           ) : undefined

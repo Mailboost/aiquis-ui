@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Box, Boxes } from "lucide-react";
-import { Button, Combobox, ErpHeader } from "@mailboost/erpboost-ui";
+import { Button, Combobox, ErpHeader } from "@mailboost/aiquis-ui";
 
 // Selection and loading belong to the caller, just as in the consuming app.
 export function ErpHeaderDemo() {

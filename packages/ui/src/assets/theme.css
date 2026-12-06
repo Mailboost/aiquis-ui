@@ -1,9 +1,9 @@
 /**
  * Theme system
  *
- * `@mailboost/erpboost-ui/styles` includes the default palette.
+ * `@mailboost/aiquis-ui/styles` includes the default palette.
  * Import exactly one optional override from `./themes/*.css` after styles
- * (for example `@mailboost/erpboost-ui/themes/cream`).
+ * (for example `@mailboost/aiquis-ui/themes/cream`).
  *
  * Palette tiers:
  *

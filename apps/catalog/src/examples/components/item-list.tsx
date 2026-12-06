@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ItemList, Link, NavLink } from "@mailboost/erpboost-ui";
+import { ItemList, Link, NavLink } from "@mailboost/aiquis-ui";
 import { Bell, Home, Package, ShoppingCart } from "lucide-react";
 
 export function BasicUsage() {

@@ -1,4 +1,4 @@
-import { Card, Grid } from "@mailboost/erpboost-ui";
+import { Card, Grid } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

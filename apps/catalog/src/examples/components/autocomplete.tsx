@@ -1,4 +1,4 @@
-import { Autocomplete } from "@mailboost/erpboost-ui";
+import { Autocomplete } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

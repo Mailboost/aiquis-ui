@@ -1,7 +1,7 @@
 // Reference example: https://ui.tailor.tech/patterns/ai-chat
 import { useEffect, useState } from "react";
 import { FileText, PenLine, RotateCcw, Search } from "lucide-react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import {
   ChainOfThought,
   ChainOfThoughtContent,

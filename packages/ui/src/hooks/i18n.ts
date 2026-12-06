@@ -48,7 +48,7 @@ export type I18nLabels<
  *
  * @example
  * ```tsx
- * import { defineI18nLabels } from "@mailboost/erpboost-ui";
+ * import { defineI18nLabels } from "@mailboost/aiquis-ui";
  *
  * export const labels = defineI18nLabels({
  *   en: {

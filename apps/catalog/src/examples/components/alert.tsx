@@ -1,4 +1,4 @@
-import { Alert } from "@mailboost/erpboost-ui";
+import { Alert } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

@@ -7,7 +7,7 @@ import {
   Fieldset,
   Form,
   Input,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { RadioGroup, RadioGroupItem } from "../shared/radio-group";
 import { Textarea } from "../shared/textarea";
 

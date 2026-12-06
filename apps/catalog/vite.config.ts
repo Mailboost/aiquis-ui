@@ -11,10 +11,10 @@ export default defineConfig({
   resolve: {
     alias: [
       {
-        find: "@mailboost/erpboost-ui/styles",
+        find: "@mailboost/aiquis-ui/styles",
         replacement: source("globals.css"),
       },
-      { find: "@mailboost/erpboost-ui", replacement: source("index.ts") },
+      { find: "@mailboost/aiquis-ui", replacement: source("index.ts") },
       { find: "@", replacement: source("") },
     ],
     dedupe: ["react", "react-dom", "react-router"],

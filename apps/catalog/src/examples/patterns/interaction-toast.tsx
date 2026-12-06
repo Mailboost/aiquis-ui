@@ -1,4 +1,4 @@
-import { Button, useToast } from "@mailboost/erpboost-ui";
+import { Button, useToast } from "@mailboost/aiquis-ui";
 
 export function InteractionToast() {
   const toast = useToast();

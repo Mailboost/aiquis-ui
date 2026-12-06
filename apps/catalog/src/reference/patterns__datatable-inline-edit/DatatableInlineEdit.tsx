@@ -10,7 +10,7 @@ import {
   createColumnHelper,
   useDataTable,
   useToast,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { Check, ChevronDown, Pencil } from "lucide-react";
 import {
   Popover,

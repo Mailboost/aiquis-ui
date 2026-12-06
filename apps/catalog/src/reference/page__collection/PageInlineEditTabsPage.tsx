@@ -13,8 +13,8 @@ import {
   useCollectionVariables,
   useDataTable,
   useToast,
-} from "@mailboost/erpboost-ui";
-import type { PageInfo, PaginationVariables } from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
+import type { PageInfo, PaginationVariables } from "@mailboost/aiquis-ui";
 import { Check, ChevronDown, Pencil } from "lucide-react";
 import { Checkbox } from "../shared/checkbox";
 import {

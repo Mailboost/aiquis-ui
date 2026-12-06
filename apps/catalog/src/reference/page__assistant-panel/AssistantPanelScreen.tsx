@@ -1,7 +1,7 @@
 // Reference example: https://ui.tailor.tech/page/assistant-panel
 import { useState } from "react";
 import { Sparkles } from "lucide-react";
-import { Badge, Button } from "@mailboost/erpboost-ui";
+import { Badge, Button } from "@mailboost/aiquis-ui";
 import { AssistantPanel } from "../patterns__ai-chat/AssistantPanel";
 
 // A regular work page with the AI assistant docked as an embedded right

@@ -1,7 +1,7 @@
 // Reference example: https://ui.tailor.tech/page/document-page
 import { useMemo, useState } from "react";
 import { ExternalLink, FileText } from "lucide-react";
-import { Button, Input, Tabs } from "@mailboost/erpboost-ui";
+import { Button, Input, Tabs } from "@mailboost/aiquis-ui";
 import type { PageReferenceAttrs } from "./DocumentEditorPageEmbed";
 import { useDocumentPageRegistry } from "./DocumentPageRegistryContext";
 import { listPagePickerCandidates } from "./documentPageRegistry";

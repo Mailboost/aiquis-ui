@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { Button, Dialog } from "@mailboost/erpboost-ui";
+import { Button, Dialog } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

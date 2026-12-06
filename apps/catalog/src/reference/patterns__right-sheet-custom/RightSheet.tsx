@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/right-sheet-custom
 import { useEffect, type ReactNode } from "react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 
 type Props = {

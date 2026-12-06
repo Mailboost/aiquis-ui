@@ -10,7 +10,7 @@ import {
   type ComponentProps,
   type ReactNode,
 } from "react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 
 // Scroll container that follows streaming output (adapted from AI Elements).

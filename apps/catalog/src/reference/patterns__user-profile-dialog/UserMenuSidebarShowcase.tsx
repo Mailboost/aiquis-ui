@@ -9,7 +9,7 @@ import {
   ShoppingCart,
   Users,
 } from "lucide-react";
-import { Avatar, Badge, SidebarGroup } from "@mailboost/erpboost-ui";
+import { Avatar, Badge, SidebarGroup } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 import { UserProfileDialog, defaultProfile } from "./UserProfileDialog";
 

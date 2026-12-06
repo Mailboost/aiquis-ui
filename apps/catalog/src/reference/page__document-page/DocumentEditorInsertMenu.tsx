@@ -16,7 +16,7 @@ import {
   Plus,
   Quote,
 } from "lucide-react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import {
   Popover,
   PopoverContent,

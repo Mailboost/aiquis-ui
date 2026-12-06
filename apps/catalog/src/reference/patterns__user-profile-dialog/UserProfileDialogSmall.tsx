@@ -8,7 +8,7 @@ import {
   Field,
   Input,
   Select,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 type SmallUserProfile = {
   name: string;

@@ -95,7 +95,7 @@ type SharedAppShellProps = React.PropsWithChildren<{
    *
    * @example
    * ```tsx
-   * import { redirectTo } from "@mailboost/erpboost-ui";
+   * import { redirectTo } from "@mailboost/aiquis-ui";
    *
    * <AppShell
    *   modules={[...]}
@@ -135,7 +135,7 @@ type SharedAppShellProps = React.PropsWithChildren<{
    *
    * @example
    * ```tsx
-   * import { useRouteError } from "@mailboost/erpboost-ui";
+   * import { useRouteError } from "@mailboost/aiquis-ui";
    *
    * const GlobalErrorBoundary = () => {
    *   const error = useRouteError() as Error;
@@ -163,7 +163,7 @@ type SharedAppShellProps = React.PropsWithChildren<{
    * @example
    * ```typescript
    * // types.d.ts
-   * declare module "@mailboost/erpboost-ui" {
+   * declare module "@mailboost/aiquis-ui" {
    *   interface AppShellRegister {
    *     contextData: {
    *       apiClient: ApiClient;
@@ -240,7 +240,7 @@ type SharedAppShellProps = React.PropsWithChildren<{
  * @example
  * ```tsx
  * // Automatic mode (configured by vite-plugin)
- * import { AppShell } from "@mailboost/erpboost-ui";
+ * import { AppShell } from "@mailboost/aiquis-ui";
  *
  * <AppShell title="My App">
  *   <SidebarLayout />
@@ -250,7 +250,7 @@ type SharedAppShellProps = React.PropsWithChildren<{
  * @example
  * ```tsx
  * // Explicit modules mode
- * import { AppShell, defineModule } from "@mailboost/erpboost-ui";
+ * import { AppShell, defineModule } from "@mailboost/aiquis-ui";
  *
  * <AppShell title="My App" modules={[...]}>
  *   <SidebarLayout />
@@ -270,7 +270,7 @@ export type AppShellProps = SharedAppShellProps & {
 /**
  * AppShell's props plus the routing mode. Memory routing is absent from the
  * public {@link AppShellProps} so it cannot be shipped by accident; tests reach
- * it via `@mailboost/erpboost-ui/testing`, which re-exports this as
+ * it via `@mailboost/aiquis-ui/testing`, which re-exports this as
  * `TestAppShellProps`.
  */
 export type AppShellInternalProps = AppShellProps & RouterContainerProps;
@@ -444,7 +444,7 @@ AppShellInternal.WithPages = (pages: PageEntry[]): FC<AppShellProps> => {
  *
  * Always browser routing. `memory` is pinned off rather than merely absent from
  * {@link AppShellProps}, so it holds for JS callers and `any` spreads too;
- * `@mailboost/erpboost-ui/testing` is the only way to memory routing.
+ * `@mailboost/aiquis-ui/testing` is the only way to memory routing.
  */
 const AppShellPublic = (props: AppShellProps) => <AppShellInternal {...props} memory={false} />;
 AppShellPublic.WithPages = AppShellInternal.WithPages;

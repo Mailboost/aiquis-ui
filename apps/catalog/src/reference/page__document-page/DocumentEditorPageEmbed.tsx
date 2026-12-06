@@ -7,7 +7,7 @@ import {
   type NodeViewProps,
 } from "@tiptap/react";
 import { AlertCircle, ExternalLink, FileText, X } from "lucide-react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 import { blockInsertionPoint } from "./documentEditorBlocks";
 import { useDocumentPageRegistry } from "./DocumentPageRegistryContext";

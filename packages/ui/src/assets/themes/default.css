@@ -523,7 +523,7 @@
 }
 
 /* Reference catalogue palette. Kept in the package so applications importing
- * erpboost-ui/styles receive the same colors shown by the catalogue. */
+ * aiquis-ui/styles receive the same colors shown by the catalogue. */
 :root {
   --success-solid: #22c55e;
   --neutral-indicator: #737373;

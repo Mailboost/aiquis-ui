@@ -1,4 +1,4 @@
-import { Select } from "@mailboost/erpboost-ui";
+import { Select } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/field-diff-table
 import { useMemo, useState } from "react";
-import { Table, Tabs } from "@mailboost/erpboost-ui";
+import { Table, Tabs } from "@mailboost/aiquis-ui";
 
 export type FieldDiff = {
   key: string;

@@ -1,4 +1,4 @@
-import { Button, Sheet } from "@mailboost/erpboost-ui";
+import { Button, Sheet } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

@@ -181,7 +181,7 @@ const clearCallbackFailures = () => {
  *
  * @example
  * ```tsx
- * import { createAuthClient, AuthProvider } from '@mailboost/erpboost-ui';
+ * import { createAuthClient, AuthProvider } from '@mailboost/aiquis-ui';
  * import { createClient, Provider } from 'urql';
  *
  * // Create auth client at module level
@@ -392,7 +392,7 @@ const AuthGuard = ({
 
 type AuthProviderProps = {
   /**
-   * The EnhancedAuthClient instance created with createAuthClient from @mailboost/erpboost-ui.
+   * The EnhancedAuthClient instance created with createAuthClient from @mailboost/aiquis-ui.
    * This allows you to initialize the client outside the component.
    */
   client: EnhancedAuthClient;
@@ -555,7 +555,7 @@ const useCallbackStatus = (client: EnhancedAuthClient): CallbackStatus => {
  *
  * @example
  * ```tsx
- * import { createAuthClient, AuthProvider } from "@mailboost/erpboost-ui";
+ * import { createAuthClient, AuthProvider } from "@mailboost/aiquis-ui";
  *
  * // Create the auth client outside of the component
  * const authClient = createAuthClient({
@@ -694,7 +694,7 @@ export const useAuth = () => {
  * @example
  * ```tsx
  * import { Suspense } from 'react';
- * import { createAuthClient, AuthProvider, useAuthSuspense } from '@mailboost/erpboost-ui';
+ * import { createAuthClient, AuthProvider, useAuthSuspense } from '@mailboost/aiquis-ui';
  *
  * const authClient = createAuthClient({
  *   clientId: 'your-client-id',

@@ -1,5 +1,5 @@
 // Reference example: https://ui.tailor.tech/patterns/supplier-cascader
-import { Button, Input } from "@mailboost/erpboost-ui";
+import { Button, Input } from "@mailboost/aiquis-ui";
 import { X } from "lucide-react";
 
 interface CompanyNameSearchProps {

@@ -12,7 +12,7 @@ import {
   Badge,
   Button,
   Textarea,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 import { FileCode2, X } from "lucide-react";
 export function DeveloperSurfacesDemo() {
   const [file, setFile] = useState("pipeline.py");

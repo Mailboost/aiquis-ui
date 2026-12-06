@@ -16,7 +16,7 @@ import {
   RemoveFormatting,
   Strikethrough,
 } from "lucide-react";
-import { Button, Tooltip } from "@mailboost/erpboost-ui";
+import { Button, Tooltip } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 import { DocumentEditorLinkPopover } from "./DocumentEditorLinkPopover";
 import { FLOATING_MENU_Z_INDEX } from "./documentEditorStyles";

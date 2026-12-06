@@ -1,6 +1,6 @@
 # Result and settings presentation compositions
 
-Two additive subpaths compose unchanged CodeWorkspace, Tabs, Alert, DescriptionList, RecordPanel and Button. Existing components/styles, including previous extraction rounds, are preserved. Import either subpath or the root API with `@mailboost/erpboost-ui/styles`.
+Two additive subpaths compose unchanged CodeWorkspace, Tabs, Alert, DescriptionList, RecordPanel and Button. Existing components/styles, including previous extraction rounds, are preserved. Import either subpath or the root API with `@mailboost/aiquis-ui/styles`.
 
 | Module | Shared presentation | Caller responsibilities |
 | --- | --- | --- |

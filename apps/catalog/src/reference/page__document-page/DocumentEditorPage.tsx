@@ -6,7 +6,7 @@ import CodeBlockLowlight from "@tiptap/extension-code-block-lowlight";
 import { createLowlight, common } from "lowlight";
 import "highlight.js/styles/github-dark.css";
 import { ChevronRight, FolderInput, Tag } from "lucide-react";
-import { Avatar, Badge, Button, Tooltip } from "@mailboost/erpboost-ui";
+import { Avatar, Badge, Button, Tooltip } from "@mailboost/aiquis-ui";
 import { cn } from "@/lib/utils";
 import { DocumentEditorBubbleToolbar } from "./DocumentEditorBubbleToolbar";
 import { DocumentEditorInsertMenu } from "./DocumentEditorInsertMenu";

@@ -7,7 +7,7 @@ import {
   Field,
   Form,
   Textarea,
-} from "@mailboost/erpboost-ui";
+} from "@mailboost/aiquis-ui";
 
 export function FormComposer() {
   const [body, setBody] = useState("");

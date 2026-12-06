@@ -1,5 +1,5 @@
 // Reference example: https://ui.tailor.tech/patterns/supplier-cascader
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { Loader2, X } from "lucide-react";
 import type { SyntheticEvent } from "react";
 import { Checkbox } from "../shared/checkbox";

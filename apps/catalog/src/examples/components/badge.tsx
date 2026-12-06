@@ -1,4 +1,4 @@
-import { Badge } from "@mailboost/erpboost-ui";
+import { Badge } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

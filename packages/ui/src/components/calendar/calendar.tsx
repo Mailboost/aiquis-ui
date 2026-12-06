@@ -36,7 +36,7 @@ export interface CalendarProps<T extends DateValue = DateValue> {
  *
  * @example
  * ```tsx
- * import { Calendar } from "@mailboost/erpboost-ui";
+ * import { Calendar } from "@mailboost/aiquis-ui";
  *
  * <Calendar aria-label="Select date" value={value} onChange={setValue} />
  * ```

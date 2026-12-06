@@ -1,4 +1,4 @@
-import { Tabs } from "@mailboost/erpboost-ui";
+import { Tabs } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

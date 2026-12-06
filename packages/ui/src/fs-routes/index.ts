@@ -2,7 +2,7 @@
  * Internal file-based routing implementation.
  *
  * This module is internal and should not be imported directly by users.
- * Use @mailboost/erpboost-ui for public types like AppShellPageProps.
+ * Use @mailboost/aiquis-ui for public types like AppShellPageProps.
  *
  * @internal
  */

@@ -1,7 +1,7 @@
 import { useCallback, useState } from "react";
-import { EditableGrid, type GridColumn } from "@mailboost/erpboost-ui";
-import { CellEditor } from "@mailboost/erpboost-ui";
-import { Button, Input } from "@mailboost/erpboost-ui";
+import { EditableGrid, type GridColumn } from "@mailboost/aiquis-ui";
+import { CellEditor } from "@mailboost/aiquis-ui";
+import { Button, Input } from "@mailboost/aiquis-ui";
 const columns: GridColumn[] = [
   { name: "id", label: "ID", type: "text", editable: false },
   { name: "name", label: "Name", type: "text", editable: true },

@@ -1,7 +1,7 @@
 // Reference example: https://ui.tailor.tech/patterns/ai-chat
 import { useEffect, useRef, useState } from "react";
 import { RotateCcw } from "lucide-react";
-import { Button } from "@mailboost/erpboost-ui";
+import { Button } from "@mailboost/aiquis-ui";
 import { Reasoning, ReasoningContent, ReasoningTrigger } from "./Reasoning";
 
 const REASONING_TEXT =

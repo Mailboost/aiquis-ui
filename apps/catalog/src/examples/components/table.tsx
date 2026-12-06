@@ -1,4 +1,4 @@
-import { Table } from "@mailboost/erpboost-ui";
+import { Table } from "@mailboost/aiquis-ui";
 
 export function BasicUsage() {
   return (

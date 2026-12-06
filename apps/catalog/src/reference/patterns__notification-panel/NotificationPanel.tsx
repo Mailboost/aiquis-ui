@@ -1,6 +1,6 @@
 // Reference example: https://ui.tailor.tech/patterns/notification-panel
 import { useMemo, useState } from "react";
-import { Badge, Button, Tabs } from "@mailboost/erpboost-ui";
+import { Badge, Button, Tabs } from "@mailboost/aiquis-ui";
 import { Sliders } from "lucide-react";
 
 type ReadFilter = "UNREAD" | "ALL";
